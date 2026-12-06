@@ -54,16 +54,17 @@ int main(void) {
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=juan4arlos&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Stats" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=juan4arlos&layout=compact&langs_count=7&theme=tokyonight&hide_border=true" alt="Top langs" />
+<img src="https://streak-stats.demolab.com/?user=juan4arlos&theme=tokyonight&hide_border=true" alt="Streak" />
 
-<br/>
+<br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=juan4arlos&theme=tokyonight&hide_border=true" alt="Streak" />
+<img src="https://img.shields.io/github/followers/juan4arlos?style=for-the-badge&logo=github&color=302b63&labelColor=24243e" alt="Seguidores" />
+<img src="https://img.shields.io/github/stars/juan4arlos?style=for-the-badge&logo=github&color=302b63&labelColor=24243e" alt="Stars" />
+<img src="https://komarev.com/ghpvc/?username=juan4arlos&style=for-the-badge&color=7AA2F7&label=VISITAS" alt="Visitas" />
 
-<br/>
+<br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=juan4arlos&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" alt="Trophies" />
+<img src="https://ghchart.rshah.org/7aa2f7/juan4arlos" alt="Gráfico de contribuições" width="90%" />
 
 </div>
 
